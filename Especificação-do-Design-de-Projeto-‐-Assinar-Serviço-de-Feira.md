@@ -1,7 +1,3 @@
-# 🥬 Especificação do Design de Projeto - Assinar Serviço de Feira
-
-## 👤 Integrante
-
 * **Rayane Yumi** | RA: 10410892
 
 ---
